@@ -3,8 +3,8 @@
 class Emit < Formula
   desc "Scheme compiler with a JIT REPL and standalone native executables"
   homepage "https://github.com/bwbensonjr/emit"
-  url "https://github.com/bwbensonjr/emit/releases/download/v0.21.0/emit-0.21.0.tar.gz"
-  sha256 "35376882036a8cb6421a921ac73834764749ed6cc17ede5ca0c78318380a0a91"
+  url "https://github.com/bwbensonjr/emit/releases/download/v0.21.1/emit-0.21.1.tar.gz"
+  sha256 "330cf47efaefc3c6332448e4f7e9cab55e8222785fa6b15318901e457a8dfdc5"
   license "MIT"
 
   depends_on arch: :arm64
